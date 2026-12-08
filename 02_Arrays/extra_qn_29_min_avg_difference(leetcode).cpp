@@ -9,7 +9,7 @@ public:
         int n = nums.size();
         
         for (int i = 0; i < n; i++) {
-            long long sum1 = 0;
+            long long sum1 = 0;// bcz sum value has to be 0 again after one iteration of calculation
             long long sum2 = 0;
             
             for (int j = 0; j <= i; j++) {
